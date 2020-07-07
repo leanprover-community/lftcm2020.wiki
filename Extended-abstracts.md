@@ -26,12 +26,26 @@ Set session: notations for set membership, set builder, inclusion, intersection 
 
 ## Wednesday
 
-## Morning
+### Morning
 
 Structures. Defining terms whose type is a structure using curly braces or anynomous constructors. Dot notation. Classes and instances. Instance implicit arguments. Extending structures.
 
-## Afternoon
+### Afternoon
 
 Algebra session. Redefine groups with their morphisms and subobjects. Define instances both abstract (eg. products) and concrete (eg. int as a group). Explain how to choose what is a `simp` lemma. As exercise, redo the same for rings.
 
 Topology session. Redefine naively topological spaces and metric spaces. Explain the issue the forgetful inheritance solves, refactor the naive attempt. As exercises, maybe put normed spaces on top (maybe using a custom real vector space class)?
+
+## Thursday
+
+### Morning
+
+Orders, including Galois connections.
+
+Groups, rings and fields.
+
+### Afternoon
+
+Linear algebra. Semimodules, modules and vector spaces; matrices and vectors; linear maps, bilinear forms, sesquilinear and quadratic forms. Choosing a basis, using a matrix or a linear map. Exercise idea: define the linear equivalence between bilinear forms and matrices?
+
+Category theory.
