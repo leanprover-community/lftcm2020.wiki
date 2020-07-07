@@ -20,7 +20,7 @@ Feel comfortable with the basic VSCode interface, open the right folder, open Le
 
 Logic session: be familiar with all kinds of quantifiers and logical connectives in Lean. Easy proofs in real analysis redone from scratch, using nothing beyond `data.real.basic`.
 
-Numbers session: understand how to go back and forth between number types. `norm_cast` and its friends. Prove that `1/(n+1)` goes to zero when `n` goes to infinity.
+Numbers session: understand how to go back and forth between number types. `norm_cast` and its friends, `norm_num`. Prove that `1/(n+1)` goes to zero when `n` goes to infinity.
 
 Set session: notations for set membership, set builder, inclusion, intersection etc. Image and preimage. Prove there is no no surjective function from a set to its power set. `finset` vs `finite` vs `fintype`. `Union`, `bUnion`, `sUnion` if possible (can be put in the Wednesday topology session if time is missing).
 
